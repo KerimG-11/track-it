@@ -1,0 +1,10 @@
+[
+    {
+        "id": "u1",
+        "kullanici_adi": "demo",
+        "parola_hash": "$2y$10$QD0fWph9aDJXtvKyl08KLufROZu0FuUzkyXcBhRLng5GaUik32EOS",
+        "ad_soyad": "Demo Kullanıcı",
+        "eposta": "demo@abonelik.test",
+        "butce": 2500
+    }
+]
