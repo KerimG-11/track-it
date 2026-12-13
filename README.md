@@ -25,8 +25,12 @@ Adres: http://127.0.0.1:8000/
 
 `php` komutu tanınmıyorsa:
 
-- Windows / XAMPP: `& 'C:\xampp\php\php.exe' -S 127.0.0.1:8000 -t public`
-- macOS / MAMP: `/Applications/MAMP/bin/php/php8.x.x/bin/php -S 127.0.0.1:8000 -t public` (sürüm klasörünü kendi bilgisayarınıza göre yazın)
+## XAMPP / MAMP (Apache) ile çalıştırma
+
+- Klasör: projeyi `htdocs/track-it` içine koyun (XAMPP: `C:\xampp\htdocs\track-it`, MAMP: `/Applications/MAMP/htdocs/track-it`).
+- Adres: http://localhost/track-it/public/
+- Port: XAMPP varsayılanı 80, MAMP varsayılanı 8888 (`http://localhost:8888/track-it/public/`).
+- macOS'ta kayıt eklenemezse `data` klasörüne yazma izni verin.
 
 Veritabanı kurulumu gerekmez.
 
